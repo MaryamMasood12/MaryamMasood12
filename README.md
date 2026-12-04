@@ -10,18 +10,17 @@ I am a passionate Mobile App Developer who enjoys creating modern, responsive, a
 
 ## Quick Navigation
 
-- About Me
-- Professional Summary
-- Technical Skills
-- Languages & Tools
-- Experience
-- Featured Projects
-- Other Projects
-- Education
-- Certifications
-- Soft Skills
-- GitHub Statistics
-- Contact Me
+- [About Me](#about-me)
+- [Professional Summary](#professional-summary)
+- [Technical Skills](#technical-skills)
+- [Languages and Tools](#languages-and-tools)
+- [Experience](#professional-experience)
+- [Featured Projects](#featured-projects)
+- [Education](#education)
+- [Certifications](#certifications)
+- [Soft Skills](#soft-skills)
+- [Languages](#languages)
+- [Contact Me](#contact-me)
 
 ---
 
